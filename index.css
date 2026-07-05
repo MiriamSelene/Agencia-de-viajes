@@ -1,0 +1,76 @@
+* {
+	box-sizing: border-box;
+}
+	body{
+	font-family: 'roboto', sans-serif;
+	margin: 0;
+}
+button{
+	font-size: 1.2em;
+	font-weight: bold;
+	padding: 10px 25px;
+	border-radius: 15px;
+	border: 1px solid rgba(0,0,0,0.5);
+	box-shadow: 2px 2px 10 px rgba(0,0,0,0.5);
+	color: rgb(130, 244, 7);
+	background-color: rgb(67, 62, 62);
+}
+button:hover{
+	background-color: rgb(70, 81, 44);
+}
+.container{
+	max-width: 1400px;
+	margin: auto;
+}
+header{ /*PROPIEDADES A TODO EL CONTENEDOR*/
+	background-color: rgb(245, 245, 245);
+	position: fixed;
+	width: 100%;
+
+}
+header .inicio{ /*LOGO ES EL NOMBRE QUE LE DI A LA CLASE*/
+	margin: 0; /*ESTO HACE QUE SE PEGUE PARA ARRIBA, PARA QUE NO EXISTA EL ESPACIO QUE SIEMPRE DEJA POR DEFAULT*/
+	padding: 25px 30px;/*ES VERTICAL O SEA ARRIBA Y ABAJO Y HORIZONTAL A UN LADO Y AL OTRO*/
+	font-weight: bold;
+	font-size: 1.5em;
+	color: saddlebrown;
+}
+header .container { /*DEL HEADER, SOLO ESTOY SELECCIONADO PARA MODIFICAR EL CONTENEDOR*/
+	display: flex;/*PARA CENTRAR VERTICALMENTE*/
+	flex-direction: row;/*HACE QUE LAS COSAS SE ALINIEN EN COLUMNA*/
+	align-items: center;/*PARA CENTRAR HORIZONTALMENT*/
+	justify-content: space-between;
+	padding-bottom: 20px;
+}
+header nav {
+	display: flex;
+	flex-direction: row;
+	text-align:center;
+	padding-bottom: 0;
+	padding-right: 20px;
+}
+header a{ /*ESTO ES PARA SEPARAR LOS LINK*/
+	padding: 5px 12px;
+	text-decoration: none; /*LO USAMOS PARA QUITARLE EL SUBRAYADO*/
+	font-weight: bold;/*LO PONEMOS SI LO QUEREMOS CAMBIAR A NEGRITAS*/
+	color: black;/*LO PONEMOS SI LO QUEREMOS CAMBIAR DE COLOR*/
+}
+header a:hover{
+	color: rgb(190, 213, 131); /*ESTO SIRVE PARA QUE AL MOMENTO DE PASAR EL RATON, SE PONGA EL COLOR ORIGINAL EN OTRO COLOR*/
+}
+#uno{ /*ES EL NOMBRE QUE LE DI A LA CLASE*/
+	display: flex;/*sirve para activar el modelo de diseño Flexbox en un contenedor, permitiendo alinear, distribuir espacio y organizar elementos (hijos) de forma automática, responsiva y flexible en una dirección (fila o columna), facilitando la alineación vertical y horizontal sin técnicas complejas*/
+	flex-direction: center;/*se utiliza dentro de un contenedor Flexbox para establecer la dirección (horizontal o vertical) y el orden de los elementos hijos (flex items) en su eje principal. Permite definir si los elementos se organizan como una fila (row) o una columna (column), facilitando la alineación y el flujo del diseño.*/
+	justify-content: center;/*sirve para alinear y distribuir el espacio libre entre los elementos hijos (ítems) a lo largo del eje principal de un contenedor (ya sea Flexbox o Grid). Es fundamental para el diseño responsivo, permitiendo centrar, agrupar al inicio/final o distribuir elementos uniformemente*/
+	text-align:center;
+	flex-direction: column;/*sirve para definir la dirección (horizontal o vertical) y el orden en que se colocan los elementos hijos dentro de un contenedor flexible (display: flex). Establece el eje principal del diseño, permitiendo organizar elementos en filas o columnas y revertir su orden CON COLUM Los elementos se apilan verticalmente, de arriba a abajo.*/
+	height: 90vh;
+	color: white;
+	background-image: linear-gradient(0deg, rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(imagen\ combi.jpeg);/* EL GRADIENT SE USA MUCHO PARA PONERLE UN OVERLINE A LA IMAGEN QUE ES UN FONDO UN POCO MÁS OSCURO PARA QUE EL TEXTO RESALTE Y TAMBIEN LE DOY COLOR, EN ESTE CASO SE ELGIIO NEGRO CON TRANSPARENCIA*/
+	background-repeat: no-repeat;
+	background-size: cover;/*sirve para definir el tamaño o escalado de una imagen de fondo (background-image) dentro de un elemento HTML, permitiendo ajustarla, estirarla, encogerla o recortarla. Es fundamental en el diseño web responsivo para asegurar que las imágenes de fondo se adapten a diferentes tamaños de pantalla Y EL COVER Escala la imagen para cubrir todo el contenedor. La imagen mantiene su proporción, pero puede recortarse si el contenedor tiene una relación de aspecto diferente.*/
+	background-position: center center;
+}
+#uno h1{
+	font-size: 2.75em;
+}

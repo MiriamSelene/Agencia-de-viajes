@@ -1,0 +1,47 @@
+* {
+	box-sizing: border-box;
+}
+	body{
+	font-family: 'roboto', sans-serif;
+	margin: 0;
+}
+header .inicio{ /*LOGO ES EL NOMBRE QUE LE DI A LA CLASE*/
+	margin: 0; /*ESTO HACE QUE SE PEGUE PARA ARRIBA, PARA QUE NO EXISTA EL ESPACIO QUE SIEMPRE DEJA POR DEFAULT*/
+	padding: 25px 30px;/*ES VERTICAL O SEA ARRIBA Y ABAJO Y HORIZONTAL A UN LADO Y AL OTRO*/
+	font-weight: bold;
+	font-size: 1.5em;
+	color: saddlebrown;
+}
+header .container { /*DEL HEADER, SOLO ESTOY SELECCIONADO PARA MODIFICAR EL CONTENEDOR*/
+	display: flex;/*PARA CENTRAR VERTICALMENTE*/
+	flex-direction: row;/*HACE QUE LAS COSAS SE ALINIEN EN COLUMNA*/
+	align-items: center;/*PARA CENTRAR HORIZONTALMENT*/
+	justify-content: space-between;
+	padding-bottom: 20px;
+}
+header nav {
+	display: flex;
+	flex-direction: row;
+	text-align:center;
+	padding-bottom: 0;
+	padding-right: 20px;
+}
+header a{ /*ESTO ES PARA SEPARAR LOS LINK*/
+	padding: 5px 12px;
+	text-decoration: none; /*LO USAMOS PARA QUITARLE EL SUBRAYADO*/
+	font-weight: bold;/*LO PONEMOS SI LO QUEREMOS CAMBIAR A NEGRITAS*/
+	color: black;/*LO PONEMOS SI LO QUEREMOS CAMBIAR DE COLOR*/
+}
+#caracteristicas .container{
+	text-align: center;
+	padding: 200px 12px;
+}
+#caracteristicas li {
+	margin: 16px 0px;
+	font-weight: bold;
+}
+
+
+
+
+

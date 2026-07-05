@@ -1,0 +1,86 @@
+* {
+	box-sizing: border-box;
+}
+	body{
+	font-family: 'roboto', sans-serif;
+	margin: 0;
+}
+h1{font-size: 2.7em;}
+	h2{font-size: 1.3em;}
+	p{font-size: .80em;}
+
+	.container{
+	max-width: 1400px;
+	margin: auto;
+}
+.color-acento {
+	color: rgb(10, 182, 201);
+}
+
+header{ /*PROPIEDADES A TODO EL CONTENEDOR*/
+	background-color: rgb(245, 245, 245);
+	position: fixed;
+	width: 100%;
+
+}
+header .inicio{ /*LOGO ES EL NOMBRE QUE LE DI A LA CLASE*/
+	margin: 0; /*ESTO HACE QUE SE PEGUE PARA ARRIBA, PARA QUE NO EXISTA EL ESPACIO QUE SIEMPRE DEJA POR DEFAULT*/
+	padding: 25px 30px;/*ES VERTICAL O SEA ARRIBA Y ABAJO Y HORIZONTAL A UN LADO Y AL OTRO*/
+	font-weight: bold;
+	font-size: 1.5em;
+	color: saddlebrown;
+}
+header .container { /*DEL HEADER, SOLO ESTOY SELECCIONADO PARA MODIFICAR EL CONTENEDOR*/
+	display: flex;/*PARA CENTRAR VERTICALMENTE*/
+	flex-direction: row;/*HACE QUE LAS COSAS SE ALINIEN EN COLUMNA*/
+	align-items: center;/*PARA CENTRAR HORIZONTALMENT*/
+	justify-content: space-between;
+	padding-bottom: 20px;
+}
+header nav {
+	display: flex;
+	flex-direction: row;
+	text-align:center;
+	padding-bottom: 0;
+	padding-right: 20px;
+}
+header a{ /*ESTO ES PARA SEPARAR LOS LINK*/
+	padding: 5px 12px;
+	text-decoration: none; /*LO USAMOS PARA QUITARLE EL SUBRAYADO*/
+	font-weight: bold;/*LO PONEMOS SI LO QUEREMOS CAMBIAR A NEGRITAS*/
+	color: black;/*LO PONEMOS SI LO QUEREMOS CAMBIAR DE COLOR*/
+}
+header a:hover{
+	color: saddlebrown; /*ESTO SIRVE PARA QUE AL MOMENTO DE PASAR EL RATON, SE PONGA EL COLOR ORIGINAL EN OTRO COLOR*/
+}
+#dos .container{
+	text-align: center;
+	padding: 100px 12px;
+	display: flex;
+	justify-content: space-evenly;
+}
+#dos .imag-container{
+	background-image: url("fondo\ de\ avion.jpeg");	
+	background-size: cover;
+	background-position: center center;
+	height: 500px;
+	width: 100%;	
+}
+#dos .texto{
+	width: 50%;
+	max-width: 600px;
+	text-align: initial;
+	padding-left: 30px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+#dos h2{
+	margin-top: 0px;
+}
+
+
+
+
+
+
